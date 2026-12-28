@@ -1,0 +1,19 @@
+{
+  "name": "lab04-distributed-chat",
+  "version": "1.0.0",
+  "description": "F.CSM306 Lab 04 - Distributed Socket.IO servers with load balancing and fault tolerance",
+  "main": "serverA.js",
+  "scripts": {
+    "install-all": "npm install",
+    "server-a": "node serverA.js",
+    "server-b": "node serverB.js",
+    "client": "node client.js",
+    "start": "concurrently \"npm run server-a\" \"npm run server-b\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "express": "^4.18.3",
+    "socket.io": "^4.7.5",
+    "socket.io-client": "^4.7.5"
+  }
+}

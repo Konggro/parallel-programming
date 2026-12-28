@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+*.out
+*.o
+lab04_distributed_mpi_full_solution/heat_mpi
+__pycache__/

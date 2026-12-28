@@ -1,0 +1,7 @@
+workload,impl,threads,size,run_i,elapsed_ms,notes
+sum,serial,1,80000000,0,641.901,res=8e+07
+sum,openmp,8,80000000,0,72.5761,res=8e+07
+sum,threads,8,80000000,0,481.241,res=8e+07
+transform,serial,1,80000000,0,1643.36,done
+transform,openmp,8,80000000,0,453.992,done
+transform,threads,8,80000000,0,289.469,done

@@ -1,0 +1,4 @@
+method,time_ms,speedup,checksum
+Sequential (Цуваа),2167.45,1.0,5.36588e+07
+OpenMP,1100.78,1.96902,5.36588e+07
+std::thread,595.362,3.64057,5.36588e+07
